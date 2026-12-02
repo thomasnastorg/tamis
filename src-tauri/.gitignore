@@ -1,0 +1,5 @@
+# Généré par Cargo
+/target/
+
+# Généré par Tauri (schémas des capabilities)
+/gen/schemas

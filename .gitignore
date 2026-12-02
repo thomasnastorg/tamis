@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Dépendances et builds (Tauri / Node / Rust)
+node_modules/
+dist/
+target/
+
+# Données locales de l'app
+*.sqlite
+*.sqlite-*
+models/
+thumbnails/
+.env
+
+# Documentation locale (non versionnée)
+docs/
